@@ -11,6 +11,6 @@ RUN apt-get update -y \
 # pour que gdb ne se link pas aux libs conda importées
 ENV LD_LIBRARY_PATH=/usr/lib/x86_64-linux-gnu:$LD_LIBRARY_PATH
  
-ENV APP_DIR_SRC=/usr/local/src/au_matching/                                                 
+ENV APP_DIR_SRC=/usr/local/src/au_matching/
 
 WORKDIR $APP_DIR_SRC

@@ -162,20 +162,20 @@ namespace calcul{
         for (size_t i = 0 ; i < vCoastLs.size() ; ++i, ++display)
         {
             //DEBUG
-            if (vCoastLs[i].distance(ign::geometry::Point(3434990.918, 2908968.443)) > 10) 
-                continue;
+            // if (vCoastLs[i].distance(ign::geometry::Point(3434990.918, 2908968.443)) > 10) 
+            //     continue;
 
             //DEBUG
             _logger->log(epg::log::DEBUG, vCoastLs[i].startPoint().toString());
             _logger->log(epg::log::DEBUG, vCoastLs[i].endPoint().toString());
 
             //DEBUG
-            ign::geometry::MultiLineString mlsDebug;
-            _mlsToolLandmask->getLocal( vCoastLs[i].getEnvelope(), mlsDebug);
-            ign::geometry::MultiPoint mpDebug;
-            ign::geometry::algorithm::OptimizedHausdorffDistanceOp::orientedDistance( mlsDebug, vCoastLs[i],mpDebug);
-            _logger->log(epg::log::DEBUG, mpDebug.toString());
-            continue;
+            // ign::geometry::MultiLineString mlsDebug;
+            // _mlsToolLandmask->getLocal( vCoastLs[i].getEnvelope(), mlsDebug);
+            // ign::geometry::MultiPoint mpDebug;
+            // ign::geometry::algorithm::OptimizedHausdorffDistanceOp::orientedDistance( mlsDebug, vCoastLs[i],mpDebug);
+            // _logger->log(epg::log::DEBUG, mpDebug.toString());
+            // continue;
 
 
             std::pair< bool, ign::geometry::LineString > pathFound = _mlsToolLandmask->getPathAlong(

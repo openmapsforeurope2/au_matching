@@ -216,9 +216,9 @@ namespace calcul{
             if (_verbose) _logger->log(epg::log::DEBUG,fAu.getId());
 
             //DEBUG
-            std::string tetId = fAu.getId();
-            if(tetId != "675cdb66-c170-4e44-8b35-16e3376a6181")
-                continue;
+            // std::string tetId = fAu.getId();
+            // if(tetId != "675cdb66-c170-4e44-8b35-16e3376a6181")
+            //     continue;
 
             detail::refineAreaWithLsEndings(mLsLandmaskNoCoasts, mpAu);
 

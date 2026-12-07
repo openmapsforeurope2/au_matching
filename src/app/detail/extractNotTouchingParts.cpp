@@ -20,7 +20,8 @@ namespace detail{
 
         std::vector < bool > vIsTouchingPoints(nbPoints, false);
         std::vector < std::set<int> > vGroup(nbPoints, std::set<int>());
-        for ( int k = 0 ; k < nbPoints ; ++k ) {
+        for ( int k = 0 ; k < nbPoints ; ++k )
+        {
             std::pair<double, std::set<int>> distGroup = refGeom->distance( ls.pointN(k), 0.1 );
             if ( distGroup.first < 0 ) {
                 continue;
@@ -56,7 +57,8 @@ namespace detail{
             return;
         }
 
-        if (notTouchingFirstSegment >= 0) {
+        if (notTouchingFirstSegment >= 0)
+        {
             int currentSegment = !isRing ? 0 : notTouchingFirstSegment;
             notTouchingFirstSegment = -1;
             int end = currentSegment;

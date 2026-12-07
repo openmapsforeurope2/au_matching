@@ -4,9 +4,6 @@
 // APP
 #include <app/tools/SegmentIndexedGeometry.h>
 
-//DEBUG
-#include <epg/log/EpgLogger.h>
-
 namespace app{
 namespace detail{
 

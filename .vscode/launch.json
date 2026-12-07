@@ -7,17 +7,17 @@
         "request": "launch",
         "program": "/usr/local/src/au_matching/bin/au_matchingd",
         "cwd": "/usr/local/src/au_matching",
-        "args": ["--c", "config/epg_parameters.ini", "fr", "--sp", "620"],
+        "args": ["--c", "config/epg_parameters.ini", "fr", "--sp", "630"],
         "stopAtEntry": true,
         "environment": [{ "name": "config", "value": "Debug" }],
         "externalConsole": true,
         "sourceFileMap": {
             "/usr/local/src/au_matching/src":"${workspaceRoot}/src",
             "/usr/local/src/libepg/src":"${workspaceRoot}/../libepg/src",
-            "/usr/local/src/sd-socle/src":"${workspaceRoot}/../sd-socle/src",
+            "/usr/local/src/socle/src":"${workspaceRoot}/../socle/src",
             "/usr/local/src/au_matching/include":"${workspaceRoot}/include",
             "/usr/local/src/libepg/include":"${workspaceRoot}/../libepg/include",
-            "/usr/local/src/sd-socle/include":"${workspaceRoot}/../sd-socle/include"
+            "/usr/local/src/socle/include":"${workspaceRoot}/../socle/include"
         },
         "pipeTransport": {
             "debuggerPath": "/usr/bin/gdb",
